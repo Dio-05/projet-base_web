@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Inscription — SUNU FITNESS</title>
+  <meta name="description" content="Inscrivez-vous à SUNU FITNESS, contactez-nous ou venez nous rendre visite à Dakar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">SF</span>
+        <span>SUNU<span class="accent">FITNESS</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Accueil</a>
+        <a href="offres.html">Offres</a>
+        <a href="coachs.html">Coachs</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">S'inscrire</a>
+      </nav>
+      <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1>Rejoignez la <span class="accent">SUNU FITNESS</span></h1>
+      <p>Inscrivez-vous en ligne ou venez nous rendre visite. Nos équipes vous répondent sous 24 h.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- FORM -->
+        <div class="form-card">
+          <h2>Formulaire d'inscription</h2>
+          <p class="form-lead">Première séance offerte pour toute nouvelle demande.</p>
+
+          <form class="form" action="#" method="post">
+            <div>
+              <label for="nom">Nom complet *</label>
+              <input id="nom" name="nom" type="text" required placeholder="Votre nom" />
+            </div>
+            <div>
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required placeholder="vous@exemple.com" />
+            </div>
+            <div>
+              <label for="tel">Téléphone</label>
+              <input id="tel" name="tel" type="tel" placeholder="+221 77 000 00 00" />
+            </div>
+            <div>
+              <label for="plan">Abonnement souhaité</label>
+              <select id="plan" name="plan">
+                <option>Essential — 14 940 FCFA</option>
+                <option selected>Premium — 23 940 FCFA</option>
+                <option>Elite — 35 940 FCFA</option>
+              </select>
+            </div>
+
+            <div class="full">
+              <label>Objectif principal</label>
+              <div class="goal-pills">
+                <label><input type="radio" name="objectif" value="forme" checked /><span>Remise en forme</span></label>
+                <label><input type="radio" name="objectif" value="poids" /><span>Perte de poids</span></label>
+                <label><input type="radio" name="objectif" value="masse" /><span>Prise de masse</span></label>
+                <label><input type="radio" name="objectif" value="bien-etre" /><span>Bien-être</span></label>
+                <label><input type="radio" name="objectif" value="perf" /><span>Performance</span></label>
+              </div>
+            </div>
+
+            <div class="full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Une question, un créneau préféré ?"></textarea>
+            </div>
+
+            <div class="full form-footer">
+              <small>En soumettant ce formulaire, vous acceptez d'être contacté par SUNU FITNESS.</small>
+              <button type="submit" class="btn btn-primary">Envoyer ma demande →</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <div class="info-card">
+            <span class="ic">📍</span>
+            <div>
+              <h3>Adresse</h3>
+              <p>Immeuble 46, Cité Keur Gorgui<br />Dakar<br />Sénégal</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="ic">📞</span>
+            <div>
+              <h3>Téléphone</h3>
+              <p>
+                <a href="tel:+221770000000">+221 77 000 00 00</a><br />
+                <a href="tel:+221780000000">+221 78 000 00 00</a>
+              </p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="ic">✉</span>
+            <div>
+              <h3>Email</h3>
+              <p><a href="mailto:contact@sunufitness.sn">contact@sunufitness.sn</a></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="ic">🕐</span>
+            <div style="flex:1;">
+              <h3>Horaires d'ouverture</h3>
+              <ul>
+                <li><span>Lun – Ven</span><strong>06h – 23h</strong></li>
+                <li><span>Samedi</span><strong>08h – 22h</strong></li>
+                <li><span>Dimanche</span><strong>09h – 20h</strong></li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <!-- MAP -->
+      <div class="map">
+        <iframe
+          title="Carte SUNU FITNESS"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-17.4877%2C14.7067%2C-17.4477%2C14.7267&layer=mapnik&marker=14.7167%2C-17.4677"
+          loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo-mark">SF</span>
+          <span>SUNU<span class="accent">FITNESS</span></span>
+        </a>
+        <p style="margin-top:14px;">Plus qu'une salle, une communauté. Repoussez vos limites avec SUNU FITNESS.</p>
+        <div class="socials">
+          <a href="#">f</a><a href="#">@</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="offres.html">Offres</a></li>
+          <li><a href="coachs.html">Coachs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Ven : 06h – 23h</li>
+          <li>Samedi : 08h – 22h</li>
+          <li>Dimanche : 09h – 20h</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="icon-list">
+          <li>Immeuble 46, Cité Keur Gorgui, Dakar, Sénégal</li>
+          <li>+221 77 000 00 00</li>
+          <li>contact@sunufitness.sn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 SUNU FITNESS. Tous droits réservés.</p>
+      <p>Conçu avec passion pour les athlètes.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+

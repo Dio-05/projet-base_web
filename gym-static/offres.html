@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offres & Abonnements — SUNU FITNESS</title>
+  <meta name="description" content="Découvrez nos abonnements et le planning des cours collectifs SUNU FITNESS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">SF</span>
+        <span>SUNU<span class="accent">FITNESS</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Accueil</a>
+        <a href="offres.html" class="active">Offres</a>
+        <a href="coachs.html">Coachs</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary nav-cta">S'inscrire</a>
+      </nav>
+      <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">Nos offres</span>
+      <h1>Choisissez l'<span class="accent">abonnement</span> qui vous correspond</h1>
+      <p>Sans engagement, résiliable à tout moment. Tous nos abonnements incluent l'accès libre à la salle 7j/7.</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section section-muted">
+    <div class="container">
+      <div class="pricing-grid">
+
+        <div class="plan">
+          <span class="plan-tag">Pour débuter</span>
+          <h3>Essential</h3>
+          <div class="plan-price"><span class="amount">14 940</span><span class="unit">FCFA / mois</span></div>
+          <ul class="plan-features">
+            <li>Accès illimité à la salle</li>
+            <li>Vestiaires & douches</li>
+            <li>Wi-Fi gratuit</li>
+            <li>Parking sécurisé</li>
+            <li>Application mobile</li>
+          </ul>
+          <a href="contact.html" class="btn btn-dark">Commencer →</a>
+        </div>
+
+        <div class="plan featured">
+          <span class="plan-tag">★ Le plus populaire</span>
+          <h3>Premium</h3>
+          <div class="plan-price"><span class="amount">23 940</span><span class="unit">FCFA / mois</span></div>
+          <ul class="plan-features">
+            <li>Tout de l'offre Essential</li>
+            <li>Cours collectifs illimités</li>
+            <li>1 séance coach / mois</li>
+            <li>Espace sauna & hammam</li>
+            <li>Programme nutrition</li>
+          </ul>
+          <a href="contact.html" class="btn btn-primary">Je m'abonne →</a>
+        </div>
+
+        <div class="plan">
+          <span class="plan-tag">Performance maximale</span>
+          <h3>Elite</h3>
+          <div class="plan-price"><span class="amount">35 940</span><span class="unit">FCFA / mois</span></div>
+          <ul class="plan-features">
+            <li>Tout de l'offre Premium</li>
+            <li>Coaching personnel illimité</li>
+            <li>Bilan trimestriel complet</li>
+            <li>Accès invité (2 / mois)</li>
+            <li>Serviette fournie</li>
+          </ul>
+          <a href="contact.html" class="btn btn-dark">Devenir Elite →</a>
+        </div>
+
+      </div>
+      <p class="pricing-note">
+        <span class="star">✦</span> Frais d'inscription offerts ce mois-ci · Engagement annuel : -15 %
+      </p>
+    </div>
+  </section>
+
+  <!-- PLANNING -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mx-auto" style="max-width:640px; margin-bottom:42px;">
+        <span class="eyebrow">Planning</span>
+        <h2 class="section-title">Cours de la semaine</h2>
+        <p class="section-lead mx-auto">Notre planning hebdomadaire — réservation via votre application SUNU FITNESS.</p>
+      </div>
+
+      <div class="planning-grid">
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Lundi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">07:00</span><div class="planning-info"><strong>Cardio Boost</strong><small>Coach Sara · Tous niveaux</small></div></li>
+            <li><span class="planning-time">12:30</span><div class="planning-info"><strong>Pilates</strong><small>Coach Yasmine · Intermédiaire</small></div></li>
+            <li><span class="planning-time">18:00</span><div class="planning-info"><strong>Body Pump</strong><small>Coach Karim · Tous niveaux</small></div></li>
+            <li><span class="planning-time">19:30</span><div class="planning-info"><strong>CrossFit</strong><small>Coach Mehdi · Avancé</small></div></li>
+          </ul>
+        </div>
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Mardi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">08:00</span><div class="planning-info"><strong>Yoga Flow</strong><small>Coach Yasmine · Tous niveaux</small></div></li>
+            <li><span class="planning-time">12:30</span><div class="planning-info"><strong>HIIT Express</strong><small>Coach Mehdi · Intermédiaire</small></div></li>
+            <li><span class="planning-time">18:00</span><div class="planning-info"><strong>Boxe Anglaise</strong><small>Coach Hicham · Tous niveaux</small></div></li>
+            <li><span class="planning-time">20:00</span><div class="planning-info"><strong>Stretching</strong><small>Coach Sara · Tous niveaux</small></div></li>
+          </ul>
+        </div>
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Mercredi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">07:00</span><div class="planning-info"><strong>Spinning</strong><small>Coach Karim · Tous niveaux</small></div></li>
+            <li><span class="planning-time">12:30</span><div class="planning-info"><strong>Renforcement</strong><small>Coach Sara · Tous niveaux</small></div></li>
+            <li><span class="planning-time">18:30</span><div class="planning-info"><strong>Zumba</strong><small>Coach Lina · Tous niveaux</small></div></li>
+            <li><span class="planning-time">20:00</span><div class="planning-info"><strong>CrossFit</strong><small>Coach Mehdi · Avancé</small></div></li>
+          </ul>
+        </div>
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Jeudi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">08:00</span><div class="planning-info"><strong>Yoga Flow</strong><small>Coach Yasmine · Tous niveaux</small></div></li>
+            <li><span class="planning-time">12:30</span><div class="planning-info"><strong>Body Pump</strong><small>Coach Karim · Tous niveaux</small></div></li>
+            <li><span class="planning-time">18:00</span><div class="planning-info"><strong>HIIT Express</strong><small>Coach Mehdi · Intermédiaire</small></div></li>
+            <li><span class="planning-time">19:30</span><div class="planning-info"><strong>Boxe Thaï</strong><small>Coach Hicham · Avancé</small></div></li>
+          </ul>
+        </div>
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Vendredi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">07:00</span><div class="planning-info"><strong>Cardio Boost</strong><small>Coach Sara · Tous niveaux</small></div></li>
+            <li><span class="planning-time">12:30</span><div class="planning-info"><strong>Pilates</strong><small>Coach Yasmine · Intermédiaire</small></div></li>
+            <li><span class="planning-time">18:00</span><div class="planning-info"><strong>Spinning</strong><small>Coach Karim · Tous niveaux</small></div></li>
+            <li><span class="planning-time">19:30</span><div class="planning-info"><strong>Functional</strong><small>Coach Mehdi · Tous niveaux</small></div></li>
+          </ul>
+        </div>
+
+        <div class="planning-day">
+          <div class="planning-day-head"><h3>Samedi</h3><span>4 cours</span></div>
+          <ul>
+            <li><span class="planning-time">09:00</span><div class="planning-info"><strong>CrossFit</strong><small>Coach Mehdi · Avancé</small></div></li>
+            <li><span class="planning-time">10:30</span><div class="planning-info"><strong>Zumba</strong><small>Coach Lina · Tous niveaux</small></div></li>
+            <li><span class="planning-time">11:30</span><div class="planning-info"><strong>Yoga Flow</strong><small>Coach Yasmine · Tous niveaux</small></div></li>
+            <li><span class="planning-time">16:00</span><div class="planning-info"><strong>Boxe Anglaise</strong><small>Coach Hicham · Tous niveaux</small></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo">
+          <span class="logo-mark">SF</span>
+          <span>SUNU<span class="accent">FITNESS</span></span>
+        </a>
+        <p style="margin-top:14px;">Plus qu'une salle, une communauté. Repoussez vos limites avec SUNU FITNESS.</p>
+        <div class="socials">
+          <a href="#">f</a><a href="#">@</a><a href="#">▶</a>
+        </div>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="offres.html">Offres</a></li>
+          <li><a href="coachs.html">Coachs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <ul>
+          <li>Lun – Ven : 06h – 23h</li>
+          <li>Samedi : 08h – 22h</li>
+          <li>Dimanche : 09h – 20h</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="icon-list">
+          <li>Immeuble 46, Cité Keur Gorgui, Dakar, Sénégal</li>
+          <li>+221 77 000 00 00</li>
+          <li>contact@sunufitness.sn</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 SUNU FITNESS. Tous droits réservés.</p>
+      <p>Conçu avec passion pour les athlètes.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
